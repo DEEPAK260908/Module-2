@@ -11,9 +11,23 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+```
+def result(a, b):
+    print("Modulo:", a % b)
 
-Add code Here
+a = int(input("Enter the first number: "))
+b = int(input("Enter the second number: "))
+result(a, b)
+```
 
 ## Output
+```
+Enter the first number: 17
+Enter the second number: 5
+Modulo: 2
+```
 
 ## Result
+Thus, the Python program defining a function that accepts two values and returns their modulo using the % operator was successfully written, giving the output 2 for the inputs 17 and 5.
+
+The aim says the function returns the modulo, but step 3 of the algorithm prints it. If your examiner expects a return value, use return a % b in the function and print("Modulo:", result(a, b)) for the call. Entering 0 as the second number raises a ZeroDivisionError.
